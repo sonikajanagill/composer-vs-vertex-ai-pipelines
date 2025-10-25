@@ -10,7 +10,7 @@ Be respectful, inclusive, and professional in all interactions. We're committed 
 
 ### Prerequisites
 
-- Python 3.8+
+- Python 3.11+
 - Git
 - GCP account with appropriate permissions
 - Terraform (for infrastructure contributions)

@@ -1,7 +1,7 @@
 # Cloud Composer vs Vertex AI Pipelines
 
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
-[![Python 3.8+](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/)
+[![Python 3.11+](https://img.shields.io/badge/python-3.11+-blue.svg)](https://www.python.org/downloads/)
 [![Google Cloud](https://img.shields.io/badge/Google%20Cloud-Vertex%20AI-4285F4?logo=google-cloud)](https://cloud.google.com/vertex-ai)
 
 **Companion repository for the article:** [Architecture Decisions: Composer vs Vertex AI Pipelines](https://sonikajanagill.com/articles/composer-vs-vertex-ai-pipelines)
@@ -31,7 +31,7 @@ Choosing the right orchestration tool is critical for MLOps success. This reposi
 ```bash
 # Required
 - Google Cloud Project with billing enabled
-- Python 3.8+
+- Python 3.11+
 - gcloud CLI installed and configured
 
 # Recommended  
