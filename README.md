@@ -1,10 +1,10 @@
-# Architecture Decisions: Cloud Composer vs Vertex AI Pipelines for MLOps
+# Cloud Composer vs Vertex AI Pipelines
 
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
 [![Python 3.8+](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/)
 [![Google Cloud](https://img.shields.io/badge/Google%20Cloud-Vertex%20AI-4285F4?logo=google-cloud)](https://cloud.google.com/vertex-ai)
 
-**Companion repository for the article:** [Architecture Decisions: Composer vs Vertex AI Pipelines](https://sonikajanagill.com/blog/composer-vs-vertex-ai-pipelines)
+**Companion repository for the article:** [Architecture Decisions: Composer vs Vertex AI Pipelines](https://sonikajanagill.com/articles/composer-vs-vertex-ai-pipelines)
 
 This repository provides production-ready code examples, decision frameworks, and implementation patterns for choosing between Cloud Composer and Vertex AI Pipelines for your MLOps workflows.
 
@@ -43,7 +43,7 @@ Choosing the right orchestration tool is critical for MLOps success. This reposi
 
 ```bash
 # Clone the repository
-git clone https://github.com/YOUR_USERNAME/composer-vs-vertex-ai-pipelines.git
+git clone https://github.com/sonikajanagill/composer-vs-vertex-ai-pipelines.git
 cd composer-vs-vertex-ai-pipelines
 
 # Install dependencies
@@ -57,7 +57,7 @@ export REGION="us-central1"
 
 ## Repository Structure
 
-```
+```text
 ├── composer/              # Cloud Composer DAG examples
 │   ├── dags/             # Production-ready DAGs
 │   └── operators/        # Custom Airflow operators
@@ -252,7 +252,7 @@ Contributions are welcome! Please see [CONTRIBUTING.md](./CONTRIBUTING.md) for g
 
 ### Related Articles
 
-- [Architecture Decisions: Composer vs Vertex AI Pipelines](https://sonikajanagill.com/blog/composer-vs-vertex-ai-pipelines)
+- [Architecture Decisions: Composer vs Vertex AI Pipelines](https://sonikajanagill.com/articles/composer-vs-vertex-ai-pipelines)
 - Coming Next: "Multi-Cloud Data Access: Workload Identity Federation Patterns"
 
 ### Google Cloud Documentation
